@@ -1,11 +1,15 @@
 # Introduction to Image Classification
 
-[1. Getting the data](#1-getting-the-data)  
-[2. Preprocessing the data](#2-preprocessing-the-data)  
-[3. Design the network architecture](#3-design-the-network-architecture)  
-[4. Train the network](#4-train-the-network)  
-[5. Evaluate the network](#5-evaluate-the-network)  
-[6. Challenges](#6-challenges)
+  - [1. Getting the data](#1-getting-the-data)
+    - [Sources of data](#sources-of-data)
+    - [What is a good dataset?](#what-is-a-good-dataset)
+  - [2. Preprocessing the data](#2-preprocessing-the-data)
+    - [Explore the data](#explore-the-data)
+    - [Splitting](#splitting)
+  - [3. Design the network architecture](#3-design-the-network-architecture)
+  - [4. Train the network](#4-train-the-network)
+  - [5. Evaluate the network](#5-evaluate-the-network)
+  - [6. Challenges](#6-challenges)
 
 Image classification is...
 
@@ -32,6 +36,14 @@ An ideal dataset would exhibit all these qualities. In practice it may not be po
 ## 2. Preprocessing the data
 
 ***
+
+### Explore the data
+
+Examine the data to understand its structure:
+
+* Check for null values
+* Check distribution of data across classes. We removed the "Disgust" class from our facial expression recognition dataset because we decided it was relatively insignificant (not enough examples compared to other groups)
+
 
 ### Splitting
 
