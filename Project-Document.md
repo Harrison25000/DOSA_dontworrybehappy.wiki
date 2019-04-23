@@ -8,7 +8,7 @@ _Copied over from the Google Doc_
 
 **We are DOSA:**  
 
-> David, Oliver, Soroush, Alistair
+> David, Oliver, Soroush, Alastair
 
 **Our MVP:**  
 > We will develop an image classification machine learning algorithm for facial expression recognition: it looks at a photo of a face and can determine what emotion is expressed
