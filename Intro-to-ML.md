@@ -19,7 +19,7 @@ i.e. our *samples* are our collection of images of facial expressions, each of w
 
 ## Training the *Classifier*
 
-A classifier is an algorithm that figures out the rules for us. The technique to write the classifier automatically is called *supervised learning*. To code this, we use scikit-learn. We use a learning algorithm to train to the classifier.
+A classifier is like a box of rules, and we use a learning algorithm to figure out the rules for us. The technique to write the classifier automatically is called *supervised learning*. To code this, we use scikit-learn. We use a learning algorithm to train to the classifier.
 
 > ```
 > Supervised Learning Recipe:
@@ -33,5 +33,11 @@ A classifier is an algorithm that figures out the rules for us. The technique to
 > +----------+
 > ```
 
-There are many types of classifiers. The decision tree is the most straightforward to visualise. However we are ultimately looking to use a Convolutional Neural Network.
+1. *Collect Training Data:* Examples of the problem we want to solve, tabulated. Each row of the table represents a single example. Each column describes a feature of that particular example. **Features** are characteristics that differentiate between examples. The last column will be the **Label**.
+2. *Train Classifier:* We use the examples to train the classifier to correctly associate feature(s) with a label. The larger the dataset and the more varied the data, the better the classifier will be.
+3. *Make predictions*: The resulting Machine Learning model can be used to make predictions.
+
+There are many types of classifiers. While a decision tree is the most straightforward to visualise, we are ultimately looking to use a Convolutional Neural Network because they better suited to image classification
+
+\<*End of [Machine Learning Recipes #1: Hello World](https://youtu.be/cKxRvEZd3Mw)*>
 
