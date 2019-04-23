@@ -46,10 +46,12 @@ Examine the data to understand its structure:
 
 ### Splitting
 
-The dataset 
+The data is split into testing and training sets using `pandas`. Usually the split is such that the majority of the data used for training, with a smaller portion reserved for testing (~15-20%).
 
 
 ## 3. Design the network architecture
+
+This involved a lot of trial and error.
 
 ## 4. Train the network
 

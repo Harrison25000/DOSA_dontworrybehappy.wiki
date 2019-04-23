@@ -40,8 +40,8 @@ This learning project has exposed us to new ideas and concepts. Between us we ha
 
 **pandas**: for data manipulation and analysis, we use it to process our dataset which was in the form of a `csv` file, reading it into *dataframes*
 
-**tensorflow**: 
+**tensorflow**: in which we build our Convolutional Neural Network. The high level Keras API is used to interact with TensorFlow. 
 
-**matplotlib**:
+**matplotlib**: Used to plot the graphs of the training output
 
-**seaborn**:
+**seaborn**: Used for the graphs illustrating class distribution
